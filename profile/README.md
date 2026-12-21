@@ -21,7 +21,8 @@
 
 - **I want an art frame.** [Flash one image to a Raspberry Pi](https://github.com/pieria-art/Pieria#a-flash-the-appliance-image-art-in-minutes) and set it up from your phone.
 - **I want to run the server.** [Use the prebuilt Docker image](https://github.com/pieria-art/Pieria#b-run-the-brain-with-docker) and point any screen at it.
-- **I use Home Assistant.** [Add the integration](https://github.com/pieria-art/pieria-homeassistant) and each display becomes a media player.
+- **I use Home Assistant.** [Add the integration](https://github.com/pieria-art/pieria-homeassistant) and each display becomes a media player. No separate server? [Run Pieria as an add-on](https://github.com/pieria-art/pieria-homeassistant-addon) on Home Assistant OS.
+- **I use an AI assistant.** [Connect it over MCP](https://github.com/pieria-art/pieria-mcp) and ask it what's on the wall, or to show you a particular painting.
 
 ## Repositories
 
@@ -29,6 +30,8 @@
 |---|---|
 | [**Pieria**](https://github.com/pieria-art/Pieria) | The server, the display, the Raspberry Pi appliance and the art catalog |
 | [**pieria-homeassistant**](https://github.com/pieria-art/pieria-homeassistant) | The Home Assistant integration (HACS) |
+| [**pieria-homeassistant-addon**](https://github.com/pieria-art/pieria-homeassistant-addon) | The Home Assistant add-on: runs the Pieria server on Home Assistant OS |
+| [**pieria-mcp**](https://github.com/pieria-art/pieria-mcp) | The MCP server: lets Claude or another AI assistant see and control your displays |
 
 ## Get involved
 
